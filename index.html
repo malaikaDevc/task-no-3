@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreshWear - Stylish Clothing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav>
+      <h1 class="logo">FreshWear</h1>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h2>Fresh & Stylish Clothing Delivered to You</h2>
+    <p>Discover trendy outfits for every occasion. Affordable, stylish, and just a click away.</p>
+    <button id="alertBtn">Shop Now</button>
+  </section>
+
+  <!-- Image Slider -->
+  <section id="gallery" class="slider-section">
+    <h2>Our Featured Collection</h2>
+    <div class="slider">
+      <img id="sliderImage" src="https://picsum.photos/id/1011/800/400" alt="Clothing Collection">
+      <div class="slider-buttons">
+        <button onclick="prevImage()">Previous</button>
+        <button onclick="nextImage()">Next</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section id="contact" class="contact-form">
+    <h2>Get in Touch With Us</h2>
+    <p>Have a question or want to place a custom order? Fill out the form below.</p>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Enter your name">
+      <input type="email" id="email" placeholder="Enter your email">
+      <textarea id="message" placeholder="Enter your message"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 FreshWear | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
